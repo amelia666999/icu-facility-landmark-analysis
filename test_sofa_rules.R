@@ -1,0 +1,10 @@
+source(file.path("R", "sofa_rules.R"))
+stopifnot(score_respiration(450, FALSE) == 0L)
+stopifnot(score_respiration(150, FALSE) == 2L)
+stopifnot(score_respiration(80, TRUE) == 4L)
+stopifnot(score_platelets(10) == 4L, score_bilirubin(7) == 3L)
+stopifnot(score_cns(14) == 1L, score_cns(5) == 4L)
+stopifnot(score_renal(4.5) == 3L, score_renal(1.0, 100) == 4L)
+stopifnot(score_sofa_total(0, 1, 2, 3, 4, 0) == 10L)
+cat("SOFA pure-function tests passed.\n")
+

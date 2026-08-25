@@ -1,0 +1,24 @@
+# Restricted or local data
+data/
+staged_data/
+local_eicu/
+audit_outputs/
+*.csv
+*.parquet
+*.rds
+*.zip
+
+# Local configuration and credentials
+.env
+*.yml
+*.yaml
+config/
+secrets/
+
+# Local outputs and IDE files
+outputs/
+.Rhistory
+.RData
+.Rproj.user/
+*.log
+
