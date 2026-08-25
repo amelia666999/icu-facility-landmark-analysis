@@ -15,8 +15,8 @@ MIMIC-IV and eICU-CRD patient-level data are not included and must be obtained d
 From the repository root, with R installed:
 
 ```r
-source("tests/test_sofa_rules.R")
-source("tests/test_pao2_fio2_pairing.R")
+source("test_sofa_rules.R")
+source("test_pao2_fio2_pairing.R")
 ```
 
 ## Reproducibility boundary
@@ -26,4 +26,3 @@ The final release will document R/Python versions, package dependencies, executi
 ## License
 
 License selection is pending author confirmation.
-
