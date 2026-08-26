@@ -1,0 +1,13 @@
+Package: icuFacilityLandmarkAnalysis
+Type: Project
+Title: Four-Landmark ICU Facility-Based Disposition Prediction
+Version: 0.1.0
+Authors@R: c(person("Baoli", "Yin", role=c("aut","cre"), email="smile_amelia@163.com"), person("Haoran", "Hu", role="aut"), person("Yongmei", "Jia", role="aut"))
+Description: Reproducible analysis utilities for landmark prediction, external
+    validation, calibration drift, competing-risk sensitivity analysis, and
+    decision-curve analysis in de-identified ICU databases.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Imports: DBI, RPostgres, readr, dplyr, tibble, glmnet, pROC, survival
+Suggests: testthat
+

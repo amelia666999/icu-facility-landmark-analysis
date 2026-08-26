@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "Four-Landmark ICU Facility-Based Disposition Prediction"
+message: "If you use this code, please cite the associated manuscript and this repository."
+authors:
+  - family-names: Yin
+    given-names: Baoli
+    orcid: "https://orcid.org/0009-0001-2034-448X"
+  - family-names: Hu
+    given-names: Haoran
+    orcid: "https://orcid.org/0009-0006-2511-2027"
+  - family-names: Jia
+    given-names: Yongmei
+    name-suffix: PhD
+    email: smile_amelia@163.com
+    orcid: "https://orcid.org/0009-0005-2080-5126"
+version: 0.1.0
+date-released: 2026-08-26
+license: MIT
+repository-code: "https://github.com/amelia666999/icu-facility-landmark-analysis"
+url: "https://github.com/amelia666999/icu-facility-landmark-analysis"
+

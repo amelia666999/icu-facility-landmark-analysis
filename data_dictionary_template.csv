@@ -1,0 +1,19 @@
+field,role,allowed_or_unit,missing_rule
+stay_key,ICU stay identifier,local database identifier,required in local input
+landmark_h,landmark time,hours: 24/48/72/96,required
+facility_code,three-class outcome,1=Home;2=Facility-based;3=In-hospital Death,required for model fitting
+age,predictor,years,component-level imputation plus indicator as specified in SAP
+creatinine,predictor,mg/dL,component-level imputation plus indicator as specified in SAP
+bilirubin,predictor,mg/dL,component-level imputation plus indicator as specified in SAP
+platelets,predictor,10^9/L,component-level imputation plus indicator as specified in SAP
+glucose,predictor,mg/dL,component-level imputation plus indicator as specified in SAP
+lactate,predictor,mmol/L,component-level imputation plus indicator as specified in SAP
+pf_ratio,predictor,mmHg,source-specific P/F rule in SAP
+gcs_total,predictor,3-15,component-level imputation plus indicator as specified in SAP
+urine_ml_24h,predictor,mL/24 h,component-level imputation plus indicator as specified in SAP
+map,predictor,mmHg,component-level imputation plus indicator as specified in SAP
+dose_score,predictor,SOFA-compatible vasopressor score,unknown dose remains missing
+resp_support,predictor,explicit mechanical ventilation/support status,unknown status remains missing
+event_time_h,survival time,hours from landmark,required for Fine-Gray input
+event_code,survival event,1=Home;2=Facility-based;3=In-hospital Death;0=censor,required for Fine-Gray input
+

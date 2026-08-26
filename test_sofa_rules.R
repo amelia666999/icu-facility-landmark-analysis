@@ -1,4 +1,5 @@
-source("sofa_rules.R")
+source_file <- if (file.exists("sofa_rules.R")) "sofa_rules.R" else file.path("R", "sofa_rules.R")
+source(source_file)
 stopifnot(score_respiration(450, FALSE) == 0L)
 stopifnot(score_respiration(150, FALSE) == 2L)
 stopifnot(score_respiration(80, TRUE) == 4L)
